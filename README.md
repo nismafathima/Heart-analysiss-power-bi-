@@ -53,8 +53,3 @@ HeartDiseaseAnalysis/
 - Integrate with **real-time hospital databases** for live monitoring.  
 - Build **mobile-friendly dashboards** for doctors and researchers.  
 - Include **geographic analysis** of heart disease prevalence.  
-
----
-
-
-Would you like me to also draft a **sample screenshot section with captions** (e.g., “Overview Page”, “Risk Factor Analysis Page”) so you can copy-paste it into your README?
