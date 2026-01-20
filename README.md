@@ -6,7 +6,8 @@
 
 A **Power BI project** that provides interactive dashboards and insights into **heart disease data**. The goal is to help healthcare professionals and researchers identify risk factors, monitor patient trends, and support data-driven decision-making.
 
----
+---<img width="1324" height="738" alt="Screenshot 2026-01-20 231446" src="https://github.com/user-attachments/assets/d77fe12f-75e2-4298-9828-84543683f9e3" />
+
 
 ## ✨ Features
 - 📊 **Patient Demographics** – Age, gender, lifestyle factors.  
